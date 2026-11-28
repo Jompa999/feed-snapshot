@@ -1,0 +1,3794 @@
+{
+ "n": 440,
+ "reqs": [
+  {
+   "label": "hn:front",
+   "url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=60",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:MRR",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=MRR&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:revenue",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=revenue&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:\"per month\"",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=%22per+month%22&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:Show HN",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=Show+HN&numericFilters=created_at_i>{T:-48h:epoch},points>8",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:launched",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=launched&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:side project",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=side+project&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:TikTok",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=TikTok&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:Shopify",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=Shopify&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:ecommerce",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=ecommerce&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:AI agent",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=AI+agent&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:app store",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=app+store&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:indie",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=indie&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:Higgsfield",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=Higgsfield&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:Seedance",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=Seedance&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:Veo 3",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=Veo+3&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:Whop",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=Whop&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:Vinted",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=Vinted&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:MCP server",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=MCP+server&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:Claude Code",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=Claude+Code&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "hn:Remotion",
+   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=Remotion&numericFilters=created_at_i>{T:-48h:epoch},points>25",
+   "kind": "json",
+   "p": [
+    "hn"
+   ]
+  },
+  {
+   "label": "github:new",
+   "url": "https://api.github.com/search/repositories?q=created:>{T:-168h:date}+stars:>40&sort=stars&order=desc&per_page=60",
+   "kind": "json",
+   "p": [
+    "github"
+   ]
+  },
+  {
+   "label": "reddit:Entrepreneur",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Entrepreneur&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:smallbusiness",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=smallbusiness&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:startups",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=startups&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:SideProject",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=SideProject&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:sidehustle",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=sidehustle&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:EntrepreneurRideAlong",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=EntrepreneurRideAlong&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:juststart",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=juststart&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:ecommerce",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ecommerce&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:shopify",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=shopify&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:dropship",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=dropship&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:AmazonSeller",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=AmazonSeller&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:FulfillmentByAmazon",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=FulfillmentByAmazon&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:TikTokShop",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=TikTokShop&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:EtsySellers",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=EtsySellers&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:Etsy",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Etsy&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:Flipping",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Flipping&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:printondemand",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=printondemand&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:PPC",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=PPC&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:marketing",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=marketing&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:PartneredYoutube",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=PartneredYoutube&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:passive_income",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=passive_income&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:beermoney",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=beermoney&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:digitalnomad",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=digitalnomad&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:LocalLLaMA",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=LocalLLaMA&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:ClaudeAI",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ClaudeAI&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:ChatGPT",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ChatGPT&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:AI_Agents",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=AI_Agents&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:StableDiffusion",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=StableDiffusion&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:aivideo",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=aivideo&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:gamedev",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=gamedev&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:IndieDev",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=IndieDev&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:Roblox",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Roblox&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:robloxgamedev",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=robloxgamedev&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:iOSProgramming",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=iOSProgramming&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:androiddev",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=androiddev&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:BuyItForLife",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=BuyItForLife&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:shutupandtakemymoney",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=shutupandtakemymoney&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:gadgets",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=gadgets&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:HomeImprovement",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=HomeImprovement&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:TikTokMadeMeBuyIt",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=TikTokMadeMeBuyIt&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:SkincareAddiction",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=SkincareAddiction&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:femalefashionadvice",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=femalefashionadvice&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:malefashionadvice",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=malefashionadvice&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:Kickstarter",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Kickstarter&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:boardgames",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=boardgames&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:HomeDecorating",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=HomeDecorating&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:Fitness",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Fitness&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:running",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=running&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:dogs",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=dogs&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:cats",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=cats&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:Cooking",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Cooking&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:AppHookup",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=AppHookup&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:iphone",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=iphone&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:gaming",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=gaming&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:collectibles",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=collectibles&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:Frugal",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Frugal&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:AmazonFBA",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=AmazonFBA&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:vinted",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=vinted&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:Depop",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Depop&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:NewTubers",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=NewTubers&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:VideoEditing",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=VideoEditing&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:UGCcreators",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=UGCcreators&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:vibecoding",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=vibecoding&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:microsaas",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=microsaas&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:SaaS",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=SaaS&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:n8n",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=n8n&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:ContentCreation",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ContentCreation&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:Finanzen",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Finanzen&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:StartUpIndia",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=StartUpIndia&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:empreendedorismo",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=empreendedorismo&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:IndianStartups",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=IndianStartups&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:dropshipping",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=dropshipping&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:vosfinances",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=vosfinances&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:MercadoLivre",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=MercadoLivre&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:DesiFragranceAddicts",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=DesiFragranceAddicts&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:investimentos",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=investimentos&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:AmazonFBATips",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=AmazonFBATips&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:GrowthHacking",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=GrowthHacking&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:TikTokShopSellers",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=TikTokShopSellers&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:MicroSaaS",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=MicroSaaS&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:WalmartSellers",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=WalmartSellers&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:eBaySellers",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=eBaySellers&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:Mercari",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Mercari&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:AffiliateMarketing",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=AffiliateMarketing&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:Ecommerce",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Ecommerce&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:Dropship",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Dropship&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "reddit:Shopify",
+   "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Shopify&after={T:-36h:iso19}&limit=100&sort=desc",
+   "kind": "json",
+   "p": [
+    "arctic"
+   ]
+  },
+  {
+   "label": "bsky:MRR",
+   "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?sort=top&limit=40&q=MRR",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:per month revenue",
+   "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?sort=top&limit=40&q=per%20month%20revenue",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:TikTok Shop",
+   "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?sort=top&limit=40&q=TikTok%20Shop",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:sold out",
+   "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?sort=top&limit=40&q=sold%20out",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:launched today",
+   "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?sort=top&limit=40&q=launched%20today",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:AI agent",
+   "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?sort=top&limit=40&q=AI%20agent",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:Claude Code",
+   "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?sort=top&limit=40&q=Claude%20Code",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:first customer",
+   "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?sort=top&limit=40&q=first%20customer",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:ecommerce brand",
+   "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?sort=top&limit=40&q=ecommerce%20brand",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:app revenue",
+   "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?sort=top&limit=40&q=app%20revenue",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:Shopify store",
+   "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?sort=top&limit=40&q=Shopify%20store",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:viral product",
+   "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?sort=top&limit=40&q=viral%20product",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:@simonwillison.net",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=15&actor=simonwillison.net",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:@swyx.io",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=15&actor=swyx.io",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:@hamel.bsky.social",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=15&actor=hamel.bsky.social",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:@eugeneyan.com",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=15&actor=eugeneyan.com",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:@chiphuyen.bsky.social",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=15&actor=chiphuyen.bsky.social",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:@jeremyphoward.bsky.social",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=15&actor=jeremyphoward.bsky.social",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:@natolambert.bsky.social",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=15&actor=natolambert.bsky.social",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:@emollick.bsky.social",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=15&actor=emollick.bsky.social",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:@pfrazee.com",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=15&actor=pfrazee.com",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:@jay.bsky.team",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=15&actor=jay.bsky.team",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:@karpathy.bsky.social",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=15&actor=karpathy.bsky.social",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:@levelsio.bsky.social",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=15&actor=levelsio.bsky.social",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:@marclou.bsky.social",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=15&actor=marclou.bsky.social",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:@tdinh.bsky.social",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=15&actor=tdinh.bsky.social",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:@dannypostma.bsky.social",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=15&actor=dannypostma.bsky.social",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:@benedictevans.bsky.social",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=15&actor=benedictevans.bsky.social",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "bsky:@caseynewton.bsky.social",
+   "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?filter=posts_no_replies&limit=15&actor=caseynewton.bsky.social",
+   "kind": "json",
+   "p": [
+    "bsky"
+   ]
+  },
+  {
+   "label": "trends:US",
+   "url": "https://trends.google.com/trending/rss?geo=US",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:GB",
+   "url": "https://trends.google.com/trending/rss?geo=GB",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:CA",
+   "url": "https://trends.google.com/trending/rss?geo=CA",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:AU",
+   "url": "https://trends.google.com/trending/rss?geo=AU",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:IN",
+   "url": "https://trends.google.com/trending/rss?geo=IN",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:DE",
+   "url": "https://trends.google.com/trending/rss?geo=DE",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:FR",
+   "url": "https://trends.google.com/trending/rss?geo=FR",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:ES",
+   "url": "https://trends.google.com/trending/rss?geo=ES",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:IT",
+   "url": "https://trends.google.com/trending/rss?geo=IT",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:NL",
+   "url": "https://trends.google.com/trending/rss?geo=NL",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:SE",
+   "url": "https://trends.google.com/trending/rss?geo=SE",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:NO",
+   "url": "https://trends.google.com/trending/rss?geo=NO",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:BR",
+   "url": "https://trends.google.com/trending/rss?geo=BR",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:MX",
+   "url": "https://trends.google.com/trending/rss?geo=MX",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:JP",
+   "url": "https://trends.google.com/trending/rss?geo=JP",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:KR",
+   "url": "https://trends.google.com/trending/rss?geo=KR",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:ID",
+   "url": "https://trends.google.com/trending/rss?geo=ID",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:PH",
+   "url": "https://trends.google.com/trending/rss?geo=PH",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:TR",
+   "url": "https://trends.google.com/trending/rss?geo=TR",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:SA",
+   "url": "https://trends.google.com/trending/rss?geo=SA",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:NG",
+   "url": "https://trends.google.com/trending/rss?geo=NG",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "trends:ZA",
+   "url": "https://trends.google.com/trending/rss?geo=ZA",
+   "kind": "text",
+   "p": [
+    "feed",
+    30
+   ]
+  },
+  {
+   "label": "appstore:us:topgrossingapplications",
+   "url": "https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:us:topfreeapplications",
+   "url": "https://itunes.apple.com/us/rss/topfreeapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:gb:topgrossingapplications",
+   "url": "https://itunes.apple.com/gb/rss/topgrossingapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:gb:topfreeapplications",
+   "url": "https://itunes.apple.com/gb/rss/topfreeapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:de:topgrossingapplications",
+   "url": "https://itunes.apple.com/de/rss/topgrossingapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:de:topfreeapplications",
+   "url": "https://itunes.apple.com/de/rss/topfreeapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:fr:topgrossingapplications",
+   "url": "https://itunes.apple.com/fr/rss/topgrossingapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:fr:topfreeapplications",
+   "url": "https://itunes.apple.com/fr/rss/topfreeapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:jp:topgrossingapplications",
+   "url": "https://itunes.apple.com/jp/rss/topgrossingapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:jp:topfreeapplications",
+   "url": "https://itunes.apple.com/jp/rss/topfreeapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:kr:topgrossingapplications",
+   "url": "https://itunes.apple.com/kr/rss/topgrossingapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:kr:topfreeapplications",
+   "url": "https://itunes.apple.com/kr/rss/topfreeapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:br:topgrossingapplications",
+   "url": "https://itunes.apple.com/br/rss/topgrossingapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:br:topfreeapplications",
+   "url": "https://itunes.apple.com/br/rss/topfreeapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:in:topgrossingapplications",
+   "url": "https://itunes.apple.com/in/rss/topgrossingapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:in:topfreeapplications",
+   "url": "https://itunes.apple.com/in/rss/topfreeapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:au:topgrossingapplications",
+   "url": "https://itunes.apple.com/au/rss/topgrossingapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:au:topfreeapplications",
+   "url": "https://itunes.apple.com/au/rss/topfreeapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:ca:topgrossingapplications",
+   "url": "https://itunes.apple.com/ca/rss/topgrossingapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:ca:topfreeapplications",
+   "url": "https://itunes.apple.com/ca/rss/topfreeapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:mx:topgrossingapplications",
+   "url": "https://itunes.apple.com/mx/rss/topgrossingapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:mx:topfreeapplications",
+   "url": "https://itunes.apple.com/mx/rss/topfreeapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:id:topgrossingapplications",
+   "url": "https://itunes.apple.com/id/rss/topgrossingapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:id:topfreeapplications",
+   "url": "https://itunes.apple.com/id/rss/topfreeapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:sa:topgrossingapplications",
+   "url": "https://itunes.apple.com/sa/rss/topgrossingapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:sa:topfreeapplications",
+   "url": "https://itunes.apple.com/sa/rss/topfreeapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:no:topgrossingapplications",
+   "url": "https://itunes.apple.com/no/rss/topgrossingapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "appstore:no:topfreeapplications",
+   "url": "https://itunes.apple.com/no/rss/topfreeapplications/limit=100/json",
+   "kind": "json",
+   "p": [
+    "appstore"
+   ]
+  },
+  {
+   "label": "rss:Simon Willison",
+   "url": "https://simonwillison.net/atom/everything/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Latent Space",
+   "url": "https://www.latent.space/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:One Useful Thing",
+   "url": "https://www.oneusefulthing.org/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Interconnects",
+   "url": "https://www.interconnects.ai/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Eugene Yan",
+   "url": "https://eugeneyan.com/rss/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Hamel Husain",
+   "url": "https://hamel.dev/index.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Karpathy blog",
+   "url": "https://karpathy.bearblog.dev/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Lilian Weng",
+   "url": "https://lilianweng.github.io/index.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Chip Huyen",
+   "url": "https://huyenchip.com/feed.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Import AI",
+   "url": "https://jack-clark.net/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Zvi",
+   "url": "https://thezvi.wordpress.com/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Dwarkesh",
+   "url": "https://www.dwarkesh.com/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Pragmatic Engineer",
+   "url": "https://newsletter.pragmaticengineer.com/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Hugging Face blog",
+   "url": "https://huggingface.co/blog/feed.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:OpenAI news",
+   "url": "https://openai.com/news/rss.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Google AI blog",
+   "url": "https://blog.google/technology/ai/rss/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Ben's Bites",
+   "url": "https://www.bensbites.com/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:The Rundown AI",
+   "url": "https://www.therundown.ai/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:TLDR AI",
+   "url": "https://tldr.tech/api/rss/ai",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Every",
+   "url": "https://every.to/feeds/all.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Lenny's Newsletter",
+   "url": "https://www.lennysnewsletter.com/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:levels.io",
+   "url": "https://levels.io/rss/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Trends.vc",
+   "url": "https://trends.vc/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Not Boring",
+   "url": "https://www.notboring.co/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Stratechery",
+   "url": "https://stratechery.com/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:TechCrunch",
+   "url": "https://techcrunch.com/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Product Hunt",
+   "url": "https://www.producthunt.com/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Modern Retail",
+   "url": "https://www.modernretail.co/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Retail Dive",
+   "url": "https://www.retaildive.com/feeds/news/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Glossy",
+   "url": "https://www.glossy.co/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Beauty Independent",
+   "url": "https://www.beautyindependent.com/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Food Dive",
+   "url": "https://www.fooddive.com/feeds/news/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Digital Commerce 360",
+   "url": "https://www.digitalcommerce360.com/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Tubefilter",
+   "url": "https://www.tubefilter.com/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:2PM",
+   "url": "https://2pml.com/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Ecommerce Fuel",
+   "url": "https://www.ecommercefuel.com/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Pocket Gamer.biz",
+   "url": "https://www.pocketgamer.biz/rss/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:GamesIndustry.biz",
+   "url": "https://www.gamesindustry.biz/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Mobilegamer.biz",
+   "url": "https://mobilegamer.biz/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Dev.to top",
+   "url": "https://dev.to/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:HF daily papers (RSS)",
+   "url": "https://papers.takara.ai/api/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:arXiv cs.AI",
+   "url": "https://rss.arxiv.org/rss/cs.AI",
+   "kind": "text",
+   "p": [
+    "feed",
+    40
+   ]
+  },
+  {
+   "label": "rss:arXiv cs.CL",
+   "url": "https://rss.arxiv.org/rss/cs.CL",
+   "kind": "text",
+   "p": [
+    "feed",
+    40
+   ]
+  },
+  {
+   "label": "rss:www.techdirt.com",
+   "url": "https://www.techdirt.com/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:thetwentyminutevc.libsyn.com",
+   "url": "https://thetwentyminutevc.libsyn.com/rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:www.lesswrong.com",
+   "url": "https://www.lesswrong.com/feed.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:scottaaronson.blog",
+   "url": "https://scottaaronson.blog/?feed=rss2",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Inc42",
+   "url": "https://inc42.com/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Tech in Asia",
+   "url": "https://www.techinasia.com/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Brazil Journal",
+   "url": "https://braziljournal.com/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Exciting Commerce",
+   "url": "https://excitingcommerce.de/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Kassenzone",
+   "url": "https://www.kassenzone.de/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Wortfilter",
+   "url": "https://www.wortfilter.de/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Marketing4eCommerce Spain",
+   "url": "https://marketing4ecommerce.net/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Journal du Net E-Business",
+   "url": "https://www.journaldunet.com/rss/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:NeoFeed Brasil",
+   "url": "https://neofeed.com.br/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:e27",
+   "url": "https://e27.co/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Finsiders Brasil",
+   "url": "https://finsidersbrasil.com.br/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Ecommerce Nation FR",
+   "url": "https://www.ecommerce-nation.fr/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Ecommerce News Europe",
+   "url": "https://ecommercenews.eu/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Mercado&Consumo",
+   "url": "https://mercadoeconsumo.com.br/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Startups.com.br",
+   "url": "https://startups.com.br/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:YourStory",
+   "url": "https://yourstory.com/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Inside Retail Asia",
+   "url": "https://insideretail.asia/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:E-Commerce Magazine FR",
+   "url": "https://www.ecommercemag.fr/rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Maddyness France",
+   "url": "https://www.maddyness.com/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Ecommerce News España",
+   "url": "https://ecommerce-news.es/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:TechNode Global",
+   "url": "https://technode.global/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:DailySocial ID",
+   "url": "https://dailysocial.id/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Fintech News Singapore",
+   "url": "https://fintechnews.sg/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:OMR - Online Marketing Rockstars",
+   "url": "https://omr.com/de/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:FrenchWeb.fr",
+   "url": "https://www.frenchweb.fr/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Sifted",
+   "url": "https://sifted.eu/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:The Ken",
+   "url": "https://the-ken.com/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Coresight Research",
+   "url": "https://coresight.com/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:ChannelX",
+   "url": "https://channelx.world/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Common Thread Collective",
+   "url": "https://commonthreadco.com/blogs/coachs-corner.atom",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Salsify Insights",
+   "url": "https://www.salsify.com/blog/rss.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Seller Labs Blog",
+   "url": "https://www.sellerlabs.com/blog/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:SmartScout Blog",
+   "url": "https://www.smartscout.com/blog/rss.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "rss:Tamebay",
+   "url": "https://tamebay.com/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    25
+   ]
+  },
+  {
+   "label": "json:HF daily papers",
+   "url": "https://huggingface.co/api/daily_papers",
+   "kind": "json",
+   "p": [
+    "hf_papers"
+   ]
+  },
+  {
+   "label": "json:Mastodon trending links",
+   "url": "https://mastodon.social/api/v1/trends/links?limit=40",
+   "kind": "json",
+   "p": [
+    "mastodon_links"
+   ]
+  },
+  {
+   "label": "json:Bilibili popular",
+   "url": "https://api.bilibili.com/x/web-interface/popular?ps=50",
+   "kind": "json",
+   "p": [
+    "bilibili"
+   ]
+  },
+  {
+   "label": "json:Lobsters hottest",
+   "url": "https://lobste.rs/hottest.json",
+   "kind": "json",
+   "p": [
+    "lobsters"
+   ]
+  },
+  {
+   "label": "json:Wikipedia most read en",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/{T:-24h:Y}/{T:-24h:m}/{T:-24h:d}",
+   "kind": "json",
+   "p": [
+    "wiki_top",
+    "en"
+   ]
+  },
+  {
+   "label": "json:Wikipedia most read de",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/de.wikipedia/all-access/{T:-24h:Y}/{T:-24h:m}/{T:-24h:d}",
+   "kind": "json",
+   "p": [
+    "wiki_top",
+    "de"
+   ]
+  },
+  {
+   "label": "json:Wikipedia most read es",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/es.wikipedia/all-access/{T:-24h:Y}/{T:-24h:m}/{T:-24h:d}",
+   "kind": "json",
+   "p": [
+    "wiki_top",
+    "es"
+   ]
+  },
+  {
+   "label": "json:Wikipedia most read ja",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/ja.wikipedia/all-access/{T:-24h:Y}/{T:-24h:m}/{T:-24h:d}",
+   "kind": "json",
+   "p": [
+    "wiki_top",
+    "ja"
+   ]
+  },
+  {
+   "label": "json:Wikipedia most read pt",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/pt.wikipedia/all-access/{T:-24h:Y}/{T:-24h:m}/{T:-24h:d}",
+   "kind": "json",
+   "p": [
+    "wiki_top",
+    "pt"
+   ]
+  },
+  {
+   "label": "json:Wikipedia most read fr",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/fr.wikipedia/all-access/{T:-24h:Y}/{T:-24h:m}/{T:-24h:d}",
+   "kind": "json",
+   "p": [
+    "wiki_top",
+    "fr"
+   ]
+  },
+  {
+   "label": "json:Steam",
+   "url": "https://store.steampowered.com/api/featuredcategories?cc=us&l=english",
+   "kind": "json",
+   "p": [
+    "steam"
+   ]
+  },
+  {
+   "label": "youtube:20VC",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCf0PBRjhf0rF8fWBIxTuoWA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:a16z",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9cn0TuPq4dnbTY-CBsm8XA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:acquiredfm",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyFqFYfTW2VoIQKylJ04Rtw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:aiexplained-official",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNJ1Ymd5yFuUPtn21xtRbbw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:AIJasonZ",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrXSVX9a1mj8l0CMLwKgMVw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:AlexBerman",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAr7M4Pz-c1WCpIz3YAJQeQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:AlexHormozi",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUyDOdBWhC1MCxEjC46d-zw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:AliAbdaal",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCoOae5nYA7VqaXzerajD0lg",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:allin",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCESLZhusAkFfsNsApnjF_Cg",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:AndrejKarpathy",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:Biaheza",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCs5wAPodliO0oVxiTD8ruvg",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:ChaseDimond",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnE1CahaRRXb-GGv27IB6KA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:CodieSanchezCT",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5fI3kxC-ewZ6ZXEYgznM7g",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:ColeMedin",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMwVTLZIRRUyyVrkjDpn4pA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:colinandsamir",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCamLstJyCa-t5gfZegxsFMw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:DannyPostma",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqiRnK5_Nf-z9YpJZ1py9mQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:DavidOndrej",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPGrgwfbkjTIgPoOh2q1BAg",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:daviefogarty",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-JHxwWL4-WoqyQIYsBvTbA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:DwarkeshPatel",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXl4i9dYBrFOabk0xGmbkRA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:EcomCrew",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1AusVytvXZa5c8VJj87b_w",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:ecomwithsamuel",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaabzwA4XGWlr2NxMchLumA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:Fireship",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:GoogleDeepMind",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:GregIsenberg",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPjNBjflYl0-HQtUvOx0Ibw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:HarryDry",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_zKyDW9v--SOS3ibuNgfNg",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:Helium10",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpBvckYg2UXArcfzRcjpPjw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:ImanGadzhi",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQ4FNww3XoNgqIlkBqEAVCg",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:IndieHackers",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJiSw1RWy_IZlZMX09UwjCw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:IndyDevDan",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x36zCEGilGpB1m-V4gmjg",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:jasonfladlien",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP6_pxA7BZ0h3vn39syGzAQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:JordanWelch",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5deKm1RRbcoUIuLuSCFprg",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:JungleScout",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0iJ3ldvDUGiUPfGiiifzVQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:Kalodata",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeGiE8U7o-tciJ1Q-Ef-2wA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:LatentSpaceTV",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvi5jNRoRVm436TVAXet1kQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:LennysPodcast",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6t1O76G0jYXOAoYCm153dA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:levelsio",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSw5U1MuzDED2Nvlx9m65-Q",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:lexfridman",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSHZKyawb77ixDdsGog4iWA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:liamottley",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCui4jxDaMb53Gdh-AZUTPAg",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:MarcLou",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCD_QdidoWBtQy4fbOkHrWPQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:matthew_berman",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:MKBHD",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBJycsmduvYEL83R_U4JriQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:MrBeast",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCX6OQ3DkcsbYNE6H8uQQuVA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:mreflow",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChpleBmo18P08aKCIgti38g",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:MyFirstMillionPod",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyaN6mg5u8Cjy2ZI4ikWaug",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:MyWifeQuitHerJob",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC32FqN3ArzlvDnZvMmtUitA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:nateherk",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2ojq-nuP8ceeHqiroeKhBA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:NetworkChuck",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9x0AN7BWHpCDHSm9NiJFJQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:NickSaraev",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbo-KbSjJDG6JWQ_MTZ_rNA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:NoPriorsPodcast",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSI7h9hydQ40K5MJHnCrQvw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:OpenAI",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:ScottHilse",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCF_UTPI3t0oLT-waokYoesQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:sebghiorghiu",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCoYtBXpTZaqQSVD8LUW4Dtg",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:SellerSprite",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCt-CD3s29QKcyJTTge28Qw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:ShopifyMasters",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLicUpeWYLe0zSCiIdZKv_g",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:SimonHoiberg",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMo28ATCDU0Kn9dpilAF79Q",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:starterstory",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChhw6DlKKTQ9mYSpTfXUYqA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:t3dotgg",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbRP3c757lWg9M-U7TyEkXA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:TheDiaryOfACEO",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:TheFutur",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-b3c7kxa5vU-bnmaROgvog",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:ThePrimeTimeagen",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUyeluBRhGPCW4rPe_UvBZQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:Think_Media",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNQxe5MzMzaeZmZbYk-orDA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:TwoMinutePapers",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:WholesaleTed",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCC8wczy7734jKPhiR2UkS9A",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:ycombinator",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcefcZRL2oaA_uBNeo5UOWg",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:HiggsfieldAI",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCh13OyDSm-Kb8ij3yZArtFg",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:ElevenLabs",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-ew9TfeD887qUSiWWAAj1w",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:vidIQ",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZLFu8bHbwtnIgWLg5UtINw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:ChristianPeverelli",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrJrY9gMcbRL2APnFCXiuBQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:SandyLeeAI",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcrH_UUxL4KFjS3pwaXvMXA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:Roboverse",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZ3KGRwOA_uONNE_6VGG2bA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:JasonCooperson",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN3tZfcySn-VVeSRdGFIYOA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:MattPennyAppliedAI",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZ2UamYbfBiUJN6zABwOQtg",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:Aitoolnavio",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTUVgDNAbTlAW_C9MvcqfGw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:SinaGPT",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCa6W5sNp-M8zjCYWayj9s3g",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:MikoAI",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_tPFXRVvznTxVbPXcj_gJQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:YouriVanHofwegen",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdR7eGozLjafYMTd2BFnJaQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:LiquiAI",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCO59_5OmxcBkKfG412X9uiw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:SpeelAI",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UClA5CehpOC4Stk8PwLbpFPQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:DigitalInsaan",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_wTbfejxVzjPPdOhbZniIw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:AutomateWithMarc",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9ayeuN4-0rtFYIrf-xUDLw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:DanKieft",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdNj_PP__5kKtjZabuEjbqA",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:MoneyMindWhop",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwvPza2Gblis2kJiuKOelOQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:EdHillAI",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5_2We-HeVdEeHcIyfmMHOg",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:CalebOrtega",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAuUpfIQAaqAWP6cWmUNZYQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:ThirdSpaceInteractive",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7eS1vqVrxHRzelGqn_L3mw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:Nafay3D",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCu6dZ7Tvlhw1BkUUDWJngqw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:ReachMora",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAi_4-apx6TTHVDVyj9X3bQ",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "youtube:ZinhoAutomates",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3i3qKQ5aR_guegQj5bhOMw",
+   "kind": "text",
+   "p": [
+    "feed",
+    8
+   ]
+  },
+  {
+   "label": "podcast:My First Million",
+   "url": "https://feeds.megaphone.fm/HS2300184645",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Latent Space",
+   "url": "https://podcast.latent.space/feed.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Acquired",
+   "url": "https://feeds.transistor.fm/acquired",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:All-In",
+   "url": "https://rss.libsyn.com/shows/254861/destinations/1928300.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Dwarkesh Podcast",
+   "url": "https://apple.dwarkesh-podcast.workers.dev/feed.rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:No Priors",
+   "url": "https://feeds.megaphone.fm/nopriors",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Twenty Minute VC",
+   "url": "https://rss.libsyn.com/shows/61840/destinations/240976.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:2X eCommerce",
+   "url": "https://anchor.fm/s/1125fae34/podcast/rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:DTC Pod",
+   "url": "https://feeds.simplecast.com/GliB4rwg",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Indie Hackers",
+   "url": "https://feeds.transistor.fm/the-indie-hackers-podcast",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Tim Ferriss Show",
+   "url": "https://rss.art19.com/tim-ferriss-show",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Diary Of A CEO",
+   "url": "https://rss2.flightcast.com/xmsftuzjjykcmqwolaqn6mdn",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Founders David Senra",
+   "url": "https://feeds.megaphone.fm/DSLLC6297708582",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:How I Built This",
+   "url": "https://feeds.megaphone.fm/VMP2035168248",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Shopify Masters",
+   "url": "https://feeds.simplecast.com/_Mc9bpsL",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Game with Alex Hormozi",
+   "url": "https://rss2.flightcast.com/zz5nwp81tktx53wb8fw6qq7j.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Contrarian Thinking",
+   "url": "https://www.spreaker.com/show/4068035/episodes/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Startup Ideas Podcast",
+   "url": "https://rss2.flightcast.com/ordbkg8yojpehffas7vr7qpc.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Cognitive Revolution",
+   "url": "https://feeds.megaphone.fm/RINTP3108857801",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Practical AI",
+   "url": "https://feeds.transistor.fm/practical-ai-machine-learning-data-science-llm",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Hard Fork",
+   "url": "https://feeds.simplecast.com/6HKOhNgS",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:eCommerceFuel",
+   "url": "https://rss.libsyn.com/shows/59163/destinations/226001.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Marketing School",
+   "url": "https://feeds.megaphone.fm/ESHO5419936864",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Side Hustle Show",
+   "url": "https://feeds.megaphone.fm/YAP9195874886",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Smart Passive Income",
+   "url": "https://rss.art19.com/smart-passive-income-podcast",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Creator Science",
+   "url": "https://feeds.megaphone.fm/TPG4024225475",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Colin and Samir",
+   "url": "https://feeds.megaphone.fm/LI6529969937",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Information's 411",
+   "url": "https://anchor.fm/s/9add758/podcast/rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Big Technology Podcast",
+   "url": "https://feeds.megaphone.fm/LI3617121267",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Masters of Scale",
+   "url": "https://rss.art19.com/masters-of-scale",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Unofficial Shopify Podcast",
+   "url": "https://feeds.simplecast.com/Ewol_LzH",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Limitless Podcast",
+   "url": "https://feeds.soundcloud.com/users/soundcloud:users:1292282904/sounds.rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:First Principles by The Ken",
+   "url": "https://feeds.transistor.fm/first-principles-261f2954-4e6b-4315-973d-17d02efc10f6",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:D2C Insider Podcast",
+   "url": "https://anchor.fm/s/c67c418/podcast/rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Café com Ecommerce",
+   "url": "https://www.omnycontent.com/d/playlist/f7f86f6a-2fbd-4ac7-ab53-b01900e5d187/da619a4e-a1f4-4438-9961-b03801308b34/dc9dd7cd-0da4-49f5-833c-b03801308b84/podcast.rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Doppelgänger Tech Talk",
+   "url": "https://anchor.fm/s/125ec9ac/podcast/rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Startup Operator",
+   "url": "https://feeds.megaphone.fm/ISP5832393577",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Papo de E-commerce",
+   "url": "https://anchor.fm/s/247e7204/podcast/rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Asia Tech Podcast",
+   "url": "https://anchor.fm/s/4393b118/podcast/rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Le Panier",
+   "url": "https://feeds.audiomeans.fr/feed/79fd1032-3732-49a2-8cc5-0d91b31e9b89.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:K5 ChefTreff",
+   "url": "https://anchor.fm/s/10a0b448c/podcast/rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Itnig Podcast",
+   "url": "https://anchor.fm/s/6f160fc/podcast/rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Do Zero ao Topo",
+   "url": "https://www.spreaker.com/show/3549440/episodes/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:ROI Hunters",
+   "url": "https://feeds.transistor.fm/roi-hunters",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Barbershop with Shantanu",
+   "url": "https://media.rss.com/thebarbershopwithshantanu/feed.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Neon Show",
+   "url": "https://rss.buzzsprout.com/1601695.rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Génération Do It Yourself",
+   "url": "https://feeds.audiomeans.fr/feed/b4a5ee3a-9230-4f9f-988d-2ae156a2d5a9.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:GrowthMakers",
+   "url": "https://feeds.audiomeans.fr/feed/cdea7c53-d1f0-4c15-ad0a-f404554f707a.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Baby Got Business",
+   "url": "https://feeds.megaphone.fm/BABYGOTBUSINESSGMBH5571592431",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Product Hackers Podcast",
+   "url": "https://anchor.fm/s/1088f9554/podcast/rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Commerce Jam",
+   "url": "https://rss.libsyn.com/shows/99965/destinations/524753.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Founder Thesis",
+   "url": "https://feeds.zencastr.com/f/mbqvPYFP.rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Indian Silicon Valley Podcast",
+   "url": "https://anchor.fm/s/b025ebc/podcast/rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Brave SEA Tech Podcast",
+   "url": "https://feed.pod.co/bravedynamics",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Ecommerce de Sucesso",
+   "url": "https://anchor.fm/s/6109d04c/podcast/rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Building It Up with SG",
+   "url": "https://rss.libsyn.com/shows/310787/destinations/2495882.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Southeast Asia Tech Show",
+   "url": "https://feed.pod.co/bravedynamics",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Ecom Show",
+   "url": "https://feeds.acast.com/public/shows/63ad9d57cc3f7e0011681c0c",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The European VC",
+   "url": "https://www.spreaker.com/show/5654344/episodes/feed",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Exit",
+   "url": "https://rss.buzzsprout.com/2632955.rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Consumer VC",
+   "url": "https://anchor.fm/s/fd908b54/podcast/rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Operators by Workweek",
+   "url": "https://feeds.transistor.fm/opt-in-weekly-by-sparkloop",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Social Commerce Podcast",
+   "url": "https://rss.libsyn.com/shows/622855/destinations/5480145.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Jason & Scot Show",
+   "url": "https://rss.libsyn.com/shows/74302/destinations/325386.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Business of Fashion Podcast",
+   "url": "https://feeds.acast.com/public/shows/6355d904dd5e0e0012da88d1",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Serious Sellers Podcast",
+   "url": "https://feed.podbean.com/helium10/feed.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:My Wife Quit Her Job",
+   "url": "https://mywifequitherjob.com/category/podcast/feed/",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Amazon Seller Podcast",
+   "url": "https://feed.podbean.com/thesixfigureamazonsellerpodcast/feed.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Seller Sessions",
+   "url": "https://sellersessions.libsyn.com/rss",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The Serious Sellers Podcast by Helium 10",
+   "url": "https://feed.podbean.com/helium10/feed.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:Ecommerce Fuel Podcast",
+   "url": "https://rss.libsyn.com/shows/48236/destinations/164442.xml",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  },
+  {
+   "label": "podcast:The eCom Mindset",
+   "url": "https://feeds.simplecast.com/adoVoBft",
+   "kind": "text",
+   "p": [
+    "feed",
+    5
+   ]
+  }
+ ]
+}

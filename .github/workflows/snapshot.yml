@@ -30,3 +30,15 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A && git commit -qm "snapshot $(date -u +%FT%H%MZ)"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data:data
+      - name: keep-alive (GitHub stops schedules after 60 days without repo activity)
+        if: github.event_name == 'schedule'
+        run: |
+          last=$(git log -1 --format=%ct HEAD)
+          if [ $(( $(date +%s) - last )) -gt $(( 25 * 86400 )) ]; then
+            date -u +%F > .keepalive
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add .keepalive
+            git commit -qm "keep-alive $(date -u +%F)" --only .keepalive
+            git push -q origin HEAD:main
+          fi

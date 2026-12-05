@@ -1,0 +1,11 @@
+{
+ "at": "2026-12-05T08:03:55+00:00",
+ "requests": 440,
+ "ok": 437,
+ "records": 9149,
+ "errors": {
+  "rss:Kassenzone": "parse ParseError",
+  "rss:Maddyness France": "parse ParseError",
+  "rss:Marketing4eCommerce Spain": "parse ParseError"
+ }
+}

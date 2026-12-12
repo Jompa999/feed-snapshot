@@ -1,0 +1,31 @@
+{
+ "at": "2026-12-12T02:37:26+00:00",
+ "requests": 440,
+ "ok": 417,
+ "records": 8612,
+ "errors": {
+  "json:Wikipedia most read de": "HTTP 404",
+  "json:Wikipedia most read en": "HTTP 404",
+  "json:Wikipedia most read es": "HTTP 404",
+  "json:Wikipedia most read fr": "HTTP 404",
+  "json:Wikipedia most read ja": "HTTP 404",
+  "json:Wikipedia most read pt": "HTTP 404",
+  "reddit:AI_Agents": "HTTP 422",
+  "reddit:AmazonFBATips": "HTTP 422",
+  "reddit:EntrepreneurRideAlong": "HTTP 422",
+  "reddit:EtsySellers": "HTTP 422",
+  "reddit:Finanzen": "HTTP 422",
+  "reddit:MicroSaaS": "HTTP 422",
+  "reddit:PartneredYoutube": "HTTP 422",
+  "reddit:aivideo": "HTTP 422",
+  "reddit:beermoney": "HTTP 422",
+  "reddit:digitalnomad": "HTTP 422",
+  "reddit:femalefashionadvice": "HTTP 422",
+  "reddit:juststart": "HTTP 422",
+  "reddit:malefashionadvice": "HTTP 422",
+  "reddit:marketing": "HTTP 422",
+  "rss:Beauty Independent": "HTTP 403",
+  "rss:Kassenzone": "parse ParseError",
+  "rss:Maddyness France": "parse ParseError"
+ }
+}

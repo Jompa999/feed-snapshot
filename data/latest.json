@@ -1,0 +1,27 @@
+{
+ "at": "2026-12-13T09:10:41+00:00",
+ "requests": 440,
+ "ok": 421,
+ "records": 8541,
+ "errors": {
+  "reddit:AmazonSeller": "HTTP 422",
+  "reddit:ClaudeAI": "HTTP 422",
+  "reddit:Depop": "HTTP 422",
+  "reddit:Etsy": "HTTP 422",
+  "reddit:Frugal": "HTTP 422",
+  "reddit:NewTubers": "HTTP 422",
+  "reddit:SideProject": "HTTP 422",
+  "reddit:SkincareAddiction": "HTTP 422",
+  "reddit:StartUpIndia": "HTTP 422",
+  "reddit:TikTokMadeMeBuyIt": "HTTP 422",
+  "reddit:TikTokShop": "HTTP 422",
+  "reddit:UGCcreators": "HTTP 422",
+  "reddit:dropship": "HTTP 422",
+  "reddit:gaming": "HTTP 422",
+  "reddit:microsaas": "HTTP 422",
+  "reddit:printondemand": "HTTP 422",
+  "rss:Beauty Independent": "HTTP 403",
+  "rss:Kassenzone": "parse ParseError",
+  "rss:Maddyness France": "parse ParseError"
+ }
+}
